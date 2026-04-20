@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  technician_profile: one
+  service_category: one
+  status: 1
+  scheduled_at: 2026-04-09 17:55:11
+  address: MyString
+  description: MyText
+  quoted_price: 9.99
+  final_price: 9.99
+  payment_status: 1
+
+two:
+  user: two
+  technician_profile: two
+  service_category: two
+  status: 1
+  scheduled_at: 2026-04-09 17:55:11
+  address: MyString
+  description: MyText
+  quoted_price: 9.99
+  final_price: 9.99
+  payment_status: 1
